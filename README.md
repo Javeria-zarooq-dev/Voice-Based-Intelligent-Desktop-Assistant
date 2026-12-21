@@ -1,35 +1,52 @@
-<h1 align="center">Hi 👋, I'm Javeria Zrooq</h1>
-<h3 align="center">A passionate frontend developer from Pakistan</h3>
+# Voice-Based Intelligent Desktop Assistant (VBIDA)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=s25binft7m04021-dot&label=Profile%20views&color=0e75b6&style=flat" alt="s25binft7m04021-dot" /> </p>
+A hands-free, voice-controlled productivity system for desktop environments — a Final Year Project (BS Information Technology, The Islamia University of Bahawalpur).
 
-- 🔭 I’m currently working on [Voice-Based-Intelligent-Desktop-Assistant](https://github.com/s25binft7m04021-dot/Voice-Based-Intelligent-Desktop-Assistant.git)
+VBIDA lets a user control a desktop computer through natural-language voice commands instead of a keyboard and mouse: open and close applications, manage files and folders, search the web, and automate routine tasks simply by speaking. It is designed especially to improve accessibility for users with physical disabilities and to reduce repetitive manual effort for everyone.
 
-- 🌱 I’m currently learning **Web Development (HTML,CSS,React, JavaScript)**
+## Objectives
 
-- 👨‍💻 All of my projects are available at [https://github.com/s25binft7m04021-dot/Voice-Based-Intelligent-Desktop-Assistant.git](https://github.com/s25binft7m04021-dot/Voice-Based-Intelligent-Desktop-Assistant.git)
+1. Real-time voice recognition with under 1 second latency
+2. NLP-based intent classification of natural-language commands
+3. Application launch and file management by voice
+4. Interactive Tkinter/PyQt GUI dashboard with live feedback
+5. SQLite command logging and history
+6. Accessible, inclusive design for differently-abled users
 
-- 📝 I regularly write articles on Web development & tech (“Not yet”)
+## Scope
 
-- 💬 Ask me about **Frontend development, React, UI/UX**
+**In scope:** voice command recognition, NLP intent detection and entity extraction, application launching/switching/closing, file and folder operations (create, open, rename, delete), web search commands, GUI dashboard with command history, local SQLite storage, wake-word detection.
 
-- 📫 How to reach me **javeriadev@gmail.com**
+**Out of scope:** cloud AI/ML model training, mobile/tablet support, multi-language support (English only in the first release), IoT/smart-home integration.
 
-- ⚡ Fun fact **I am funny**
+## Technology Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/abc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="abc" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/abc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abc" height="30" width="40" /></a>
-<a href="https://codesandbox.com/abc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="abc" height="30" width="40" /></a>
-<a href="https://instagram.com/abc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="abc" height="30" width="40" /></a>
-</p>
+| Component | Technology |
+|---|---|
+| Core language | Python 3.x |
+| NLP engine | NLTK |
+| Speech recognition | SpeechRecognition library |
+| Text-to-speech | pyttsx3 (SAPI5) |
+| GUI | Tkinter / PyQt5 |
+| Database | SQLite |
+| OS integration | `os`, `subprocess`, `shutil` |
+| Hardware | Microphone (built-in or USB) |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## Architecture
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=s25binft7m04021-dot&show_icons=true&locale=en&layout=compact" alt="s25binft7m04021-dot" /></p>
+Five modular layers: Audio Capture (input) → Speech Recognition (processing) → NLP Intent Engine with NLTK (intelligence) → Command Executor (action) → Tkinter/PyQt GUI (presentation), with SQLite logging every command event and pyttsx3 giving spoken feedback.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=s25binft7m04021-dot&show_icons=true&locale=en" alt="s25binft7m04021-dot" /></p>
+## Documentation
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=s25binft7m04021-dot&" alt="s25binft7m04021-dot" /></p>
+- [Project Proposal](VBIDA_Proposal.pdf)
+- [Software Requirements Specification (SRS)](<VBIDA_SRS (2) (1).pdf>)
+- [Software Design Document (SDD)](VBIDA_SDD.docx)
+- [Roadmap](docs/ROADMAP.md)
+
+## Project Status
+
+Documentation phase complete (Proposal, SRS, SDD). Implementation follows the roadmap in [docs/ROADMAP.md](docs/ROADMAP.md).
+
+## Author
+
+**Javeria Zrooq** — BS Information Technology, The Islamia University of Bahawalpur
